@@ -28,7 +28,7 @@ Design Check (DRC): 0 Errors, 0 Unconnected Items.
 Design Check (ERC): 0 Errors, 0 Warnings.
 
 🖼️ Design Preview
-(Insert your 3D render image here, just like you did for Board 0)
+(gerber/usb0.png)
 
 🛠️ Tools Used
 KiCad 10.0 (Schematic Capture & PCB Layout)
@@ -37,5 +37,5 @@ KiCad 10.0 (Schematic Capture & PCB Layout)
 This board is the next step toward my ultimate goal of designing a custom Flight Controller. The immediate next step is to write the C firmware for the STM32 to implement USB Mass Storage Class (MSC), allowing the computer to read the MicroSD card. Future plans also include moving to 4-layer boards for better signal integrity.
 
 
-*(gerber/usb0.png)*
+
 
