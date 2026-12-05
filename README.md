@@ -36,18 +36,6 @@ KiCad 10.0 (Schematic Capture & PCB Layout)
 🚀 Future Plans
 This board is the next step toward my ultimate goal of designing a custom Flight Controller. The immediate next step is to write the C firmware for the STM32 to implement USB Mass Storage Class (MSC), allowing the computer to read the MicroSD card. Future plans also include moving to 4-layer boards for better signal integrity.
 
-🚀 Final Steps before you commit to GitHub:
-Copy this exact text into your 
-README.md
- file in the 
-usb-c-microsd-card-reader
- repository.
 
-Upload your 3D render to the /Images folder and link it in the README where it says 
-*(Insert your 3D render image here...)*
-.
-
-Make sure your KiCad files are in /Hardware and your Gerbers are in /Gerbers.
-
-Once it looks like your Board 0 page, send me the link! Then it's time for JLCPCB.
+*(gerber/usb0.png)*
 
