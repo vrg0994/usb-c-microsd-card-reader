@@ -28,7 +28,9 @@ Design Check (DRC): 0 Errors, 0 Unconnected Items.
 Design Check (ERC): 0 Errors, 0 Warnings.
 
 🖼️ Design Preview
-(gerber/usb0.png)
+(usb-c-microsd-card-reader/gerber
+/usb0.png
+)
 
 🛠️ Tools Used
 KiCad 10.0 (Schematic Capture & PCB Layout)
